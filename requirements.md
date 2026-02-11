@@ -4,9 +4,7 @@
 
 **MELA.ONE is architected as a modular system so that frontend intelligence and backend infrastructure can evolve independently.**
 
-This AI-powered Civic Navigation & Planning Platform is designed for mass gatherings with:
-- **Hackathon A Focus**: Frontend + AI (UX, AI reasoning, RAG, decision-making)
-- **Hackathon B Focus**: AWS/Backend (Scalable infrastructure, admin systems, data ingestion, APIs)
+This AI-powered Civic Navigation & Planning Platform is designed for mass gatherings, combining intelligent user experiences with scalable backend infrastructure.
 
 ---
 

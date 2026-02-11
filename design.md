@@ -28,7 +28,7 @@ Frontend (Web / PWA)
 
 ---
 
-## 2. Frontend Design (Hackathon A Focus)
+## 2. Frontend Design
 
 ### Technology Stack
 - **Framework**: React / Next.js
@@ -91,7 +91,7 @@ Frontend (Web / PWA)
 
 ---
 
-## 4. Backend Design (Hackathon B — AWS)
+## 4. Backend Design
 
 ### Suggested AWS Services
 
@@ -188,8 +188,8 @@ Each city can be deployed as an independent module.
 
 ## 8. Why This Is a Perfect Hackathon System
 
-✅ **Frontend-centric AI** — Judges see intelligent UX  
-✅ **Backend-ready** — Scalable AWS architecture  
+✅ **Frontend-centric AI** — Intelligent UX with natural language processing  
+✅ **Scalable backend** — AWS architecture ready for production  
 ✅ **Civic & community impact** — Real-world problem solving  
 ✅ **Real-world deployable** — Not just a demo  
 ✅ **Scalable & modular** — Multi-city expansion ready  
